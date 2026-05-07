@@ -1,0 +1,5 @@
+config:
+  student-service:
+    url: http://localhost:8080/student/management/v1
+  teacher-service:
+    url: http://localhost:8081/teacher/management/v1
